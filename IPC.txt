@@ -1,0 +1,174 @@
+Section: 302
+Crime: Murder
+Description: Whoever commits murder shall be punished.
+Punishment: Death penalty or imprisonment for life
+Fine: May also be liable to fine
+
+---
+
+Section: 378
+Crime: Theft
+Description: Whoever dishonestly takes movable property out of the possession of any person without consent.
+Punishment: Up to 3 years imprisonment
+Fine: Fine may be imposed
+
+---
+
+Section: 420
+Crime: Cheating and dishonestly inducing delivery of property
+Description: Whoever cheats and thereby dishonestly induces the person to deliver property.
+Punishment: Up to 7 years imprisonment
+Fine: Liable to fine
+
+---
+
+Section: 406
+Crime: Criminal Breach of Trust
+Description: Misappropriation or conversion of entrusted property.
+Punishment: Up to 3 years imprisonment
+Fine: Fine may be imposed
+
+---
+
+Section: 354
+Crime: Assault or criminal force to woman with intent to outrage modesty
+Description: Assaulting or using criminal force on a woman with intent to outrage her modesty.
+Punishment: 1 to 5 years imprisonment
+Fine: Liable to fine
+
+---
+
+Section: 376
+Crime: Rape
+Description: A man commits rape under circumstances defined under IPC.
+Punishment: Minimum 10 years imprisonment (can extend to life)
+Fine: Fine may be imposed
+
+---
+
+Section: 499
+Crime: Defamation
+Description: Making or publishing any imputation harming a person's reputation.
+Punishment: Up to 2 years imprisonment
+Fine: Fine or both
+
+---
+
+Section: 120B
+Crime: Criminal Conspiracy
+Description: Agreement between two or more persons to commit an illegal act.
+Punishment: Depends on severity of crime
+Fine: May be applicable
+Section: 304
+Crime: Culpable Homicide not amounting to Murder
+Description: Causing death without intention to commit murder but with knowledge of likely harm.
+Punishment: Life imprisonment or up to 10 years
+Fine: May also be imposed
+
+Section: 307
+Crime: Attempt to Murder
+Description: Attempting to cause death with intention or knowledge.
+Punishment: Up to 10 years imprisonment (can extend to life)
+Fine: Fine may be imposed
+
+Section: 323
+Crime: Voluntarily Causing Hurt
+Description: Causing bodily pain, disease, or infirmity to another person.
+Punishment: Up to 1 year imprisonment
+Fine: Up to ₹1000 or both
+
+Section: 324
+Crime: Causing Hurt by Dangerous Weapons
+Description: Inflicting harm using weapons or dangerous means.
+Punishment: Up to 3 years imprisonment
+Fine: Fine or both
+
+Section: 325
+Crime: Voluntarily Causing Grievous Hurt
+Description: Causing serious injury such as fracture or permanent damage.
+Punishment: Up to 7 years imprisonment
+Fine: Fine may be imposed
+
+Section: 326
+Crime: Grievous Hurt by Dangerous Weapons
+Description: Causing severe injury using deadly weapons.
+Punishment: Life imprisonment or up to 10 years
+Fine: Fine may be imposed
+
+Section: 341
+Crime: Wrongful Restraint
+Description: Obstructing a person from proceeding in any direction.
+Punishment: Up to 1 month imprisonment
+Fine: Up to ₹500 or both
+
+Section: 342
+Crime: Wrongful Confinement
+Description: Illegally restraining a person in a confined space.
+Punishment: Up to 1 year imprisonment
+Fine: Up to ₹1000 or both
+
+Section: 354
+Crime: Assault on Woman with Intent to Outrage Modesty
+Description: Assaulting or using force against a woman intending to outrage her modesty.
+Punishment: 1 to 5 years imprisonment
+Fine: Fine may be imposed
+
+Section: 354A
+Crime: Sexual Harassment
+Description: Unwelcome physical contact, advances, or sexually colored remarks.
+Punishment: Up to 3 years imprisonment
+Fine: Fine or both
+
+Section: 363
+Crime: Kidnapping
+Description: Taking a person away without consent or lawful authority.
+Punishment: Up to 7 years imprisonment
+Fine: Fine may be imposed
+
+Section: 365
+Crime: Kidnapping with Intent to Confine
+Description: Kidnapping a person with intent to secretly confine them.
+Punishment: Up to 7 years imprisonment
+Fine: Fine may be imposed
+
+Section: 379
+Crime: Theft
+Description: Dishonestly taking movable property without consent.
+Punishment: Up to 3 years imprisonment
+Fine: Fine or both
+
+Section: 384
+Crime: Extortion
+Description: Obtaining property through fear or coercion.
+Punishment: Up to 3 years imprisonment
+Fine: Fine or both
+
+Section: 392
+Crime: Robbery
+Description: Theft or extortion involving violence or threat.
+Punishment: Up to 10 years imprisonment
+Fine: Fine may be imposed
+
+Section: 395
+Crime: Dacoity
+Description: Robbery committed by five or more persons.
+Punishment: Life imprisonment or up to 10 years
+Fine: Fine may be imposed
+
+Section: 448
+Crime: House Trespass
+Description: Entering someone’s property unlawfully.
+Punishment: Up to 1 year imprisonment
+Fine: Fine up to ₹1000 or both
+
+Section: 463
+Crime: Forgery
+Description: Making false documents to cause damage or fraud.
+Punishment: Up to 2 years imprisonment
+Fine: Fine or both
+
+Section: 471
+Crime: Using Forged Document
+Description: Using a fake document as genuine.
+Punishment: Same as forgery
+Fine: Fine may be imposed
